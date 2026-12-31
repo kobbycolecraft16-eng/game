@@ -15,6 +15,13 @@ Open [index.html](./index.html) in a modern browser with an internet connection.
 
 Touch controls are available on smaller screens.
 
+## Visual upgrade
+- Layered rally-car geometry with fender details, rear wing, mirrors and lighting elements
+- Physically based metallic paint, clear coat, glass and wet-surface materials
+- Dual forward spotlights with visible fog-cone glow
+- Rain streaks, splash particles and multiple reflective puddles
+- Speed-responsive screen-space motion blur and cinematic colour grading
+
 ## Features
 - Procedurally generated mountain rally stage
 - Third-person chase camera and alternate forward camera
