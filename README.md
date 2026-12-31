@@ -1,34 +1,37 @@
-# DIRT RUSH — Rally Series
+# STREET LEGENDS: WANTED
 
-A browser-based 3D third-person rally driving prototype built with Three.js.
+A cross-platform browser-based 3D street-racing prototype built with Three.js. Designed for Windows keyboard play and mobile touch controls.
 
 ## Run
-Open [index.html](./index.html) in a modern browser with an internet connection. The page loads Three.js modules from jsDelivr. If your browser blocks ES modules from local files, run it through a static server such as VS Code Live Server.
+Open [index.html](./index.html) in a modern browser with an internet connection. Three.js is loaded as an ES module from jsDelivr. If local file restrictions block modules, run the folder through a static server such as VS Code Live Server.
 
 ## Controls
+### Windows
 - **W / Up Arrow** — accelerate
 - **S / Down Arrow** — brake / reverse
 - **A, D / Left, Right Arrows** — steer
-- **Space** — handbrake
-- **R** — reset the car
+- **Space** — drift
+- **G** — open garage
 - **C** — switch camera
+- **R** — reset car
 
-Touch controls are available on smaller screens.
+### Mobile
+On-screen left/right, gas, brake and drift buttons are provided. Use landscape orientation for a wider view.
 
-## Visual upgrade
-- Layered rally-car geometry with fender details, rear wing, mirrors and lighting elements
-- Physically based metallic paint, clear coat, glass and wet-surface materials
-- Dual forward spotlights with visible fog-cone glow
-- Rain streaks, splash particles and multiple reflective puddles
-- Speed-responsive screen-space motion blur and cinematic colour grading
+## Prototype features
+- Procedural night city circuit with buildings, illuminated windows and street lights
+- Third-person chase and forward camera views
+- Procedural sports coupe with metallic paint, clear coat, glass, wheels and lighting
+- Paint colour, engine power, grip and drift setup customization
+- Wet and gravel road sections with different handling
+- Fictional pursuit alert levels and following police AI
+- Reputation points from driving and drift activity
+- Responsive HUD and touch controls
 
-## Features
-- Procedurally generated mountain rally stage
-- Third-person chase camera and alternate forward camera
-- Hard-surface rally car assembled from 3D geometry
-- Metallic paint with clear coat, glass and detailed wheels
-- Real-time shadows, fog, terrain props and dust
-- Reflective puddle surface using a planar reflector
-- Speed, timer and checkpoint HUD
+## Current scope and limitations
+This is a playable browser prototype, not yet a native Unreal Engine 5 project or a packaged Windows/mobile app. It uses procedural geometry and simplified arcade vehicle physics. The police system is a game mechanic. Production-ready vehicle models, audio, save data, richer career events, accessibility settings, performance profiling and native packaging remain future work.
 
-This is a playable prototype. It uses procedural scenery and geometry rather than licensed photogrammetry or a production vehicle model.
+## Platform targets
+- **Windows:** desktop Chrome, Edge or Firefox with keyboard.
+- **Mobile:** Android/iOS browser with WebGL and touch support.
+- Keep the device and browser updated; a stable internet connection is needed to load Three.js from the CDN.
